@@ -1,6 +1,6 @@
 {
   "name": "orbit",
-  "displayName": "Postman Orbit",
+  "displayName": "Orbit",
   "version": "1.0.0",
   "description": "Turn any task into the right API calls. Orbit finds public API endpoints that fit your task and generates instructions to call them, so agents can discover, evaluate, and integrate public APIs.",
   "author": {
