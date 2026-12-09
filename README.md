@@ -1,4 +1,4 @@
-# Postman Orbit for Cursor
+# Orbit for Cursor
 
 Turn any task into the right API calls.
 
@@ -25,7 +25,7 @@ just as important, what it can't do, so the agent can decide without trial and e
 
 ### From the Cursor Marketplace
 
-Once the plugin is listed, open the Cursor Marketplace, search for **Postman Orbit**
+Once the plugin is listed, open the Cursor Marketplace, search for **Orbit**
 (`orbit`), and install it. The MCP server, skill, and rule are set up for you.
 
 ### Local install (development)
